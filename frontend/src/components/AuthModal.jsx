@@ -2,8 +2,7 @@ import React, { useState } from 'react';
 import { X, User, Briefcase } from 'lucide-react';
 
 export default function AuthModal({ isOpen, onClose, onLogin }) {
-  const [role, setRole] = useState('client'); // client, provider
-
+  const [role, setRole] = useState('client');
   if (!isOpen) return null;
 
   return (
@@ -11,7 +10,7 @@ export default function AuthModal({ isOpen, onClose, onLogin }) {
       <div className="absolute inset-0 bg-slate-900/80 backdrop-blur-sm animate-in fade-in" onClick={onClose}></div>
       <div className="bg-white rounded-[2.5rem] shadow-2xl w-full max-w-md relative z-10 overflow-hidden animate-in zoom-in-95 duration-300">
         <div className="bg-emerald-900 p-10 text-white text-center">
-          <h2 className="text-3xl font-black mb-2 uppercase tracking-tight">Вхід до Aura</h2>
+          <h2 className="text-3xl font-black mb-2 uppercase tracking-tight">Вхід до Haven</h2>
           <p className="text-emerald-400 font-bold text-sm">Оберіть свій тип акаунту</p>
         </div>
 

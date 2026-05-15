@@ -32,7 +32,7 @@ export default function Navbar({ lang, setLang, user, onLogout, onOpenAuth }) {
 
           <div className="flex items-center gap-6 relative">
             
-            {/* Custom Language Dropdown */}
+            {/* Кастом Язык */}
             <div className="relative">
               <button 
                 onClick={() => setIsLangMenuOpen(!isLangMenuOpen)}
@@ -64,7 +64,7 @@ export default function Navbar({ lang, setLang, user, onLogout, onOpenAuth }) {
               )}
             </div>
 
-            {/* Auth Buttons / User Profile */}
+            {/* Аутификация и профиль */}
             <div className="hidden sm:flex items-center gap-4">
               {user ? (
                 <div className="flex items-center gap-4 bg-emerald-700 px-4 py-2 rounded-md border border-emerald-600">
